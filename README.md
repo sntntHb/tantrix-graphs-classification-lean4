@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4812](https://img.shields.io/badge/unsolved--science-PR_%234812-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4812)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of Connectivity, Planarity, Eulerianness, Polytope Obstructions, and Commercial Graph $T_3^{\mathrm{comm}}$ structure for the generalized rotation-quotiented Tantrix graphs $T_n$ ($n \ge 1$) from Heidi Burgiel and Mahmoud El-Hashash, *Open questions on Tantrix graphs*, *The Mathematical Gazette*, Vol. 101, No. 550, March 2017, pp. 83–89 (`FORM-21948`).
 
