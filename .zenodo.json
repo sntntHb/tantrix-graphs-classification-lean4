@@ -1,0 +1,16 @@
+{
+  "title": "Structural Classification of Generalized Tantrix Graphs $T_n$ in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles resolution of Connectivity, Planarity, Eulerianness, Polytope Obstructions, and Commercial Graph $T_3^{\\mathrm{comm}}$ structure for the generalized rotation-quotiented Tantrix graphs $T_n$ ($n \\ge 1$) from Heidi Burgiel and Mahmoud El-Hashash, Open questions on Tantrix graphs, The Mathematical Gazette, Vol. 101, No. 550, March 2017, pp. 83–89 (FORM-21948).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
